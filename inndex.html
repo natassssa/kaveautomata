@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Kávéautomata</title>
+</head>
+<body>
+
+    <div class="automata">
+        <h1>Kávéautomata</h1>
+
+        <p>Válaszd ki az italodat és a méretét!</p>
+
+        <label>Ital:</label>
+        <select id="ital">
+            <option value="K1">Espresso</option>
+            <option value="K2" selected>Cappuccino</option>
+            <option value="T1">Zöld tea</option>
+        </select>
+
+        <br><br>
+
+        <label>Méret:</label>
+        <select id="meret">
+            <option value="S">Kicsi</option>
+            <option value="M">Közepes</option>
+            <option value="L" selected>Nagy</option>
+        </select>
+
+        <br><br>
+
+        <p>Egyenleg: <strong id="egyenleg">1000 Ft</strong></p>
+
+        <button onclick="vasarlas()">Fizetés</button>
+
+        <div class="eredmeny" id="eredmeny">
+            Válaszd ki az italodat!
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
