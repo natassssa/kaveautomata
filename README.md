@@ -1,0 +1,2 @@
+# kaveautomata
+Egyszerű JavaScript kávéautomata
